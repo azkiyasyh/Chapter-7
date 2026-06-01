@@ -1,0 +1,683 @@
+Using pre-set license
+Built from '2022.3/respin/2022.3.62f2-4af31df585-v2' branch; Version is '2022.3.62f3 (96770f904ca7) revision 9860879'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'en' Physical Memory: 65314 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+D:/PROJEK UNITY/BAB 7 (Spatial Sounds)
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+50790
+Successfully changed project path to: D:/PROJEK UNITY/BAB 7 (Spatial Sounds)
+D:/PROJEK UNITY/BAB 7 (Spatial Sounds)
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [25968]  Target information:
+
+Player connection [25968]  * "[IP] 192.168.100.133 [Port] 0 [Flags] 2 [Guid] 2726614508 [EditorId] 2726614508 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-F0RUFSR) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25968] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25968] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 32 workers.
+Refreshing native plugins compatible for Editor in 8.68 ms, found 10 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f3 (96770f904ca7)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/PROJEK UNITY/BAB 7 (Spatial Sounds)/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 5060 Ti (ID=0x2d04)
+    Vendor:   NVIDIA
+    VRAM:     16050 MB
+    Driver:   32.0.15.9186
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56088
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.004130 seconds.
+- Loaded All Assemblies, in  0.202 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 126 ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.290 seconds
+Domain Reload Profiling: 492ms
+	BeginReloadAssembly (61ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (5ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (85ms)
+		LoadAssemblies (61ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (83ms)
+			TypeCache.Refresh (82ms)
+				TypeCache.ScanAssembly (74ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (290ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (263ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (174ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (1ms)
+			ProcessInitializeOnLoadAttributes (61ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.424 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.475 seconds
+Domain Reload Profiling: 898ms
+	BeginReloadAssembly (82ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (12ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (293ms)
+		LoadAssemblies (192ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (148ms)
+			TypeCache.Refresh (121ms)
+				TypeCache.ScanAssembly (108ms)
+			ScanForSourceGeneratedMonoScriptInfo (19ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (475ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (381ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (281ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 3.77 ms, found 10 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 5768 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 79 unused Assets / (85.3 KB). Loaded Objects now: 6237.
+Memory consumption went from 187.8 MB to 187.7 MB.
+Total: 2.551900 ms (FindLiveObjects: 0.239400 ms CreateObjectMapping: 0.063500 ms MarkObjects: 2.143000 ms  DeleteObjects: 0.105500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.293 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.556 seconds
+Domain Reload Profiling: 848ms
+	BeginReloadAssembly (97ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (2ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (15ms)
+	LoadAllAssembliesAndSetupDomain (156ms)
+		LoadAssemblies (176ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (26ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (556ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (309ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (218ms)
+			ProcessInitializeOnLoadMethodAttributes (29ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 3.77 ms, found 10 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 5738 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 72 unused Assets / (58.9 KB). Loaded Objects now: 6248.
+Memory consumption went from 180.5 MB to 180.5 MB.
+Total: 2.491100 ms (FindLiveObjects: 0.283400 ms CreateObjectMapping: 0.141500 ms MarkObjects: 1.993800 ms  DeleteObjects: 0.071900 ms)
+
+Prepare: number of updated asset objects reloaded= 55
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/TestUtilities.cs: 6254eb1a350eef64e71ef430399d5750 -> 
+  custom:scripting/precompiled-assembly-types:Microsoft.MixedReality.Toolkit.Tests.Utilities: 6b87f0b023be6c80264a90857f943257 -> 
+  custom:scripting/monoscript/fileName/TestHand.cs: 30afd99be3bed96016044c3d409e6009 -> 
+  custom:scripting/monoscript/fileName/PlayModeTestUtilities.cs: 79d734fe58994383376769cb577c6a11 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/TestController.cs: 86d5b011ae4f982badd24707bf885638 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/TestMotionController.cs: d407e1d2c6ac2e68645cfbc1b637f0bf -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 5.66 ms, found 10 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 157 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4 unused Assets / (24.6 KB). Loaded Objects now: 6401.
+Memory consumption went from 93.7 MB to 93.7 MB.
+Total: 2.568100 ms (FindLiveObjects: 0.290700 ms CreateObjectMapping: 0.141500 ms MarkObjects: 2.110200 ms  DeleteObjects: 0.024900 ms)
+
+Prepare: number of updated asset objects reloaded= 55
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/DPadInteraction.cs: 95e73fe253040182d7d3a72946b178f3 -> 93f85c8ba74c4199c8fc9b6e8c6fb8a6
+  custom:scripting/monoscript/fileName/OpenXRFeatureSettingsEditor.cs: 432d4287b2c032d3f57733ec7a14ca52 -> 46f7bc9b6667349416d592c92274a2cd
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationAnchorEXT.cs: 172f2bf1eae17af25faf50186e780f67 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/XrSpatialEntityUnpersistInfoEXT.cs: 14ce443dcc3c2f34e827cd377937e494 -> 
+  custom:scripting/monoscript/fileName/XrCreateSpatialDiscoverySnapshotCompletionEXT.cs: 8bd636787b8535672085af97ce71d3e3 -> 
+  custom:scripting/monoscript/fileName/XrCreateSpatialDiscoverySnapshotCompletionInfoEXT.cs: d10d4197dbbe05725bb322ac616ad6ab -> 
+  custom:scripting/monoscript/fileName/OpenXRLoaderSettings.cs: 90647cc400823b41df847a6cbfc29026 -> 
+  custom:scripting/monoscript/fileName/PollEventRouter.cs: 6a87ef8ce51247c55fbcaa990eef8a9b -> 
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationQrCodeEXT.cs: ee62fe31f3f94b5a98189aa82146fa06 -> 
+  custom:scripting/monoscript/fileName/MetaQuestFeatureEditor.cs: acb175f41678fa8897fabd924791b0e7 -> fff340053bb2e94334d0d5989f2eb349
+  custom:scripting/monoscript/fileName/XrSpatialDiscoveryPersistenceUuidFilterEXT.cs: cf27f8d95ba336f316b635cfdcc4e876 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:scripting/monoscript/fileName/XrFuturePollResultEXT.cs: bb7cae4f71d9416db79cd4c8c33d586e -> 
+  custom:scripting/monoscript/fileName/XrSpatialFilterTrackingStateEXT.cs: 2901ecc4faa2220fe3722aad5ec1935e -> 
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationBaseHeaderEXT.cs: 9b7c26b2c20e429cf8fef920d37058e6 -> 
+  custom:scripting/monoscript/fileName/PalmPoseInteraction.cs: d1ed093e68224e5cc45274e3ae6adc1c -> 6bd25b6029acb9127f25748cb0b6d2a8
+  custom:scripting/monoscript/fileName/XrSpatialMeshDataEXT.cs: 8bd7924878e1f8a8254162152510fb8f -> 
+  custom:scripting/precompiled-assembly-types:Unity.XR.OpenXR.Editor: 148aa18cfcdc6b008fa4ee1420fbb9b4 -> 0624602cc43b8bcb526e378d285c35de
+  custom:scripting/monoscript/fileName/MetaQuestTouchPlusControllerProfile.cs: 4e520896c61257b66b72a7db8b275278 -> 4b9439e11567c27c85546e11bafeabe7
+  custom:scripting/monoscript/fileName/OpenXRRuntime.cs: 41cdbd5bfbc4a71a3067e813237075c2 -> c3a00f9ce6a0283dcb391b83637adf44
+  custom:scripting/monoscript/fileName/OpenXRApiLayersBuildProcessorWindows.cs: 30a137f63b1dca9be3629733d1842a89 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/XrSpatialPersistenceContextResultEXT.cs: ef90bfe3fcaa18509870d20a0535008d -> 
+  custom:scripting/monoscript/fileName/MetaQuestTouchProControllerProfile.cs: 924a0a20cbec88241d3a6560225c517c -> 9fffae235d4c14901711127c7daeb86c
+  custom:scripting/monoscript/fileName/XrSpatialPersistenceContextCreateInfoEXT.cs: 24dbd0945bf202b207dc067118f09a5e -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentPlaneSemanticLabelListEXT.cs: 881d980a2e21a0e70941993756407633 -> 
+  custom:scripting/monoscript/fileName/AndroidMouseInteractionProfile.cs: ec7b13e0c89786bf7a554068b543eedf -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentMarkerListEXT.cs: 908ac5b8b107d2d0b90b61f300027e85 -> 
+  custom:scripting/monoscript/fileName/OpenXRFeatureUICommon.cs: 461800e5238100664aadc5872df93167 -> 45f7a59cd9c5cd84e28e0f7a429879c2
+  custom:scripting/monoscript/fileName/XrSpatialComponentPersistenceListEXT.cs: 65d2165b6fb266f0d54f782ea2622288 -> 
+  custom:scripting/monoscript/fileName/ApiLayersFeature.cs: f447e2a698c91dc2ad6dcb9d09f78e44 -> 
+  custom:scripting/monoscript/fileName/XrSpatialDiscoverySnapshotCreateInfoEXT.cs: 29170cb5960bbaf04cd4968f44b4a475 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/XrBaseInStructure.cs: d6d03fa665334e0c569614470d0f3cbf -> 
+  custom:scripting/monoscript/fileName/OpenXRLoaderUI.cs: 9a80d2e453353745eb2f0dd55330d851 -> ebd8d704d5e26f054d43886c272cd005
+  custom:scripting/monoscript/fileName/XrSpatialComponentMesh3DListEXT.cs: a6cf279f21cee03404d9755ea2ff9c2a -> 
+  custom:scripting/monoscript/fileName/XrExtent3Df.cs: b78231469dde9e63626ab03dbc932560 -> 
+  custom:scripting/monoscript/fileName/WaitForRestartFinish.cs: c5a146c5b1d306e0748cbca9592361f1 -> 0e76bf389cf347a5d8d6432ec661895f
+  custom:scripting/monoscript/fileName/KHRSimpleControllerProfile.cs: 3b25cc37f550e18bd565ed99a4735dab -> bcdcb81587b2075f7af2f75706b9e69a
+  custom:scripting/monoscript/fileName/OpenXRBuildProcessor.cs: 78ee5da2c331be8992399c1b88b44da9 -> 48dc0e114f75799c0d74bafe70808189
+  custom:scripting/monoscript/fileName/OpenXRFeatureInternal.cs: 8f6297df34271fdb1ce2d9607ec6261d -> 90647cc400823b41df847a6cbfc29026
+  custom:scripting/monoscript/fileName/OpenXRFeatureSettings.cs: 8f6297df34271fdb1ce2d9607ec6261d -> 90647cc400823b41df847a6cbfc29026
+  custom:scripting/monoscript/fileName/OpenXRSpaceSettings.cs: 8f6297df34271fdb1ce2d9607ec6261d -> 90647cc400823b41df847a6cbfc29026
+  custom:scripting/monoscript/fileName/DPadInteractionCustomEditor.cs: 99cd61b34a13338ccbcfea9c8d6abe5b -> d93785eeae2b4d41d39f603bd6f9849d
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationMicroQrCodeEXT.cs: 149d9b0ed07cc024f0a116d194b8448f -> 
+  custom:scripting/monoscript/fileName/XrSpatialEntityPersistInfoEXT.cs: 8af6b0e50753ad22a1d41768485f7bb1 -> 
+  custom:scripting/monoscript/fileName/ConformanceAutomationFeature.cs: cecaa95652b5ef8cb218b1dba74d83f1 -> 97112e825fad9ed87f6a9c7acc231c0b
+  custom:scripting/monoscript/fileName/CoreValidationLogSupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/PackageSettingsLocator.cs: c78722c627d891ec3f02aa4b8692d08a -> 
+  custom:scripting/monoscript/fileName/FeatureHelpers.cs: 04ad13b1b8191b392f3bd1df6ddd9271 -> 0e8d07707daeed1da30b1605e903226b
+  custom:scripting/monoscript/fileName/DebuggerState.cs: 9e1dc0a50db973559c612ce1e515d668 -> 41070b7a08cc178a9ea51324cdaf5b81
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/OpenXRHmd.cs: be9ba1f914b0ca630d830f312e55d947 -> 1624687aa096b40d58d149d9c6304cca
+  custom:scripting/monoscript/fileName/MockOpenXREnvironment.cs: 5afc22d6339564aff8cd94d3d48a5a71 -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentDataQueryResultEXT.cs: 3adcc863eaa72ba0c7909a6f5c4f4507 -> 
+  custom:scripting/monoscript/fileName/OpenXRMangementSettings.cs: 92bd940a5b14de9463a17a42849426eb -> 5a013b6c45b1e1d06085cb1496493b86
+  custom:scripting/monoscript/fileName/OculusTouchControllerProfile.cs: 30174fa0cf36f963f4ec71c1aeb12f39 -> 03df51b5c781d1980f509408bae72bc8
+  custom:scripting/monoscript/fileName/IPlatformSupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/XrPersistSpatialEntityCompletionEXT.cs: 9c87b49515e7e0b63a0dfa6d2413c0cf -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentBounded3DListEXT.cs: 371188ada5d0e5005d2232f92904972c -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentMesh2DListEXT.cs: 14029e0a4651191571f3051eae3ef573 -> 
+  custom:scripting/monoscript/fileName/KnownFeatureSets.cs: aaafa662e95d04c38a79220af801077a -> 2cf391597f07a52473981e9cc2b41b67
+  custom:scripting/monoscript/fileName/XrFutureCancelInfoEXT.cs: 97356741124f10ef85abd29c0107ba6f -> 
+  custom:scripting/monoscript/fileName/IPackageSettings.cs: 8e85869c653ea8f84aef1b034761ffb8 -> 
+  custom:scripting/monoscript/fileName/OpenXRResultStatus.cs: da6213097aa4a23f0985f33a71eda92c -> 
+  custom:scripting/monoscript/fileName/XrSpatialContextPersistenceConfigEXT.cs: 3f86989e208ecc46248bdf4bb3f996dd -> 
+  custom:scripting/monoscript/fileName/OpenXRProjectValidationRulesSetup.cs: 25e2d07ebf4abc51d6b13033f9d9631b -> 63c520149123eced22b6028c5ebd9d08
+  custom:scripting/monoscript/fileName/MockOpenXREnvironmentSettings.cs: d405d46a2a6014258b6ce9b8e6b9ab97 -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentPlaneAlignmentListEXT.cs: 9ad7d6f5ad6db1833ceaa11ccdd8920b -> 
+  custom:scripting/monoscript/fileName/OpenXRNativeApi.cs: b7cc85d2c6bd4d05b56b4e50f95932de -> 
+  custom:scripting/monoscript/fileName/XrSpatialAnchorCreateInfoEXT.cs: fc4054166ff7a328d497e44e2e7088c6 -> 
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationAprilTagEXT.cs: 88ec01cb6df2128bbae4583e03be1779 -> 
+  custom:scripting/monoscript/fileName/MicrosoftHandInteraction.cs: 4dc4abdfb772f525705d10e2a1807220 -> dac920740153b0163dda0f7e56920e40
+  custom:scripting/monoscript/fileName/LogSupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationArucoMarkerEXT.cs: 8587488ca79ed048f0614154c27a1fef -> 
+  custom:scripting/monoscript/fileName/XrFutureCompletionBaseHeaderEXT.cs: 00c3836df7dd8484b9dc559114ff4dc2 -> 
+  custom:scripting/monoscript/fileName/RuntimeDebuggerWindow.cs: 410e78f6930c47a47f060ada0f65ea14 -> 0bc1d5ee7ce2553d42d62861471f3c44
+  custom:scripting/monoscript/fileName/XrUnpersistSpatialEntityCompletionEXT.cs: 67d0c629a9b786ba8ca521973a0ecc14 -> 
+  custom:scripting/monoscript/fileName/PackageSettingsEditor.cs: 3d290d8387d6b7e9107e28c918b35a75 -> 6212fddebb8f67c4da0f50592230839b
+  custom:scripting/monoscript/fileName/XrFuturePollInfoEXT.cs: 9c5ceac816f25a3770c6c9c8882bac03 -> 
+  custom:scripting/monoscript/fileName/OpenXRApiLayersBundle.cs: 656a257c86b069f83935f385740422a9 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/precompiled-assembly-types:Unity.XR.OpenXR: 98617db0e91eeed355ba48cb79fc8cdf -> 64fb7b56c0e77b1cb19edbda1f85e4db
+  custom:scripting/monoscript/fileName/OpenXRLoader.cs: 0a390cb75d019256a3fc204102cb314c -> 2a03893d4aa4b960c2f49090b4b03a7b
+  custom:scripting/monoscript/fileName/XrResult.cs: 2ec0a721a7f0ef7667b44784ebff8b0c -> 
+  custom:scripting/monoscript/fileName/ValveIndexControllerProfile.cs: dcb1a84c7641748e3dbe495d3f7fcacd -> f923b1771c835a70375d3505e818878d
+  custom:scripting/monoscript/fileName/XrExtent2Df.cs: b3b3a577516a166f917548e069eac975 -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentDataQueryConditionEXT.cs: f84d45a57f3f2d66ef6bd6f0ffc4b642 -> 
+  custom:scripting/monoscript/fileName/OculusQuestFeatureEditor.cs: caa2240a357715777809c1e155d7fcfc -> af70b82209b4cf6ce20a2da2892dfc5f
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/SpaceWarpFeature.cs: 1859412c5a802f23705149274bc4cbb2 -> 9c8f754b179105a525da036552f0fb22
+  custom:scripting/monoscript/fileName/OpenXRChooseRuntimeLibraries.cs: 310f73dd2546cb472dfd9dd2b709f43e -> 3923c2f1337a35d737ad0192eb46b432
+  custom:scripting/monoscript/fileName/OpenXRApiVersion.cs: 33a29628043051f7e0ed2f5351380b6b -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentBounded2DListEXT.cs: 79da6fd59dd9107f9ef800c8bc3a59a7 -> 
+  custom:scripting/monoscript/fileName/XrFovf.cs: 1c3568c23e62a0446d691f21a1ba9c76 -> 
+  custom:scripting/monoscript/fileName/OculusQuestFeature.cs: f4ac8316c0f32dfaffd8fcb19bf24db7 -> 041c3418dd65b8e99ca410c708996814
+  custom:scripting/monoscript/fileName/OpenXRFeatureSetManager.cs: 4e048d6bab7aae2619fe673806cc6ebf -> 4f340a53d115a7e1888d00ddc4cd614b
+  custom:scripting/monoscript/fileName/XrSpatialMarkerStaticOptimizationEXT.cs: 40de388355b81e1c48dfc8634a7cda7b -> 
+  custom:scripting/monoscript/fileName/OpenXRColorSubmissonModeList.cs: c5c371b3c10ce050fcca3ce0bbdf4109 -> 62c3c48199b3c893ece86757b75b0604
+  custom:scripting/monoscript/fileName/OpenXRUtility.cs: c9c08bfbdacbe0dd33e419d1d82db65a -> af9b8bca68ffa2bc69f78ec0da9cf1fd
+  custom:scripting/monoscript/fileName/OpenXRPermissionSettings.cs: 8f6297df34271fdb1ce2d9607ec6261d -> 90647cc400823b41df847a6cbfc29026
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/MockRuntime.cs: 4707e1b72a1c680c9bca910cce99580c -> 8e970d93da4762c7d57e9c9dd2b36dbb
+  custom:scripting/monoscript/fileName/OpenXRDevice.cs: f3c3823f4956568d1e9728f978cdcf7b -> 1b3be9b024fb29351711164fb0577202
+  custom:scripting/monoscript/fileName/ApiDumpLogSupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/OpenXRUnityAPI.cs: 45bb7e1c3ff6f74b6c2cddf5d0db4aef -> 95d0f03221767acb8a4a43279af12154
+  custom:scripting/monoscript/fileName/HTCViveControllerProfile.cs: 68cbea6a75bb808962ef4679852274fe -> 575b921c71649e99576a05f0add9cf5d
+  custom:scripting/monoscript/fileName/OpenXRApiLayersPropertyDrawer.cs: 778df3611324981654d2e08048864b18 -> 
+  custom:scripting/monoscript/fileName/XrSpatialComponentParentListEXT.cs: 9ed2dfc4c9f5872781118e9c17474712 -> 
+  custom:scripting/monoscript/fileName/XrVector3f.cs: e5cea2a8fa98a342f6914e7d1cf97c50 -> 
+  custom:scripting/monoscript/fileName/XrVector2f.cs: 9c86ad9b1d17fb522faab8869aefb146 -> 
+  custom:scripting/monoscript/fileName/XrFutureCompletionEXT.cs: 3586597b1711d81e0dbc2527f1094a1d -> 
+  custom:scripting/monoscript/fileName/TestUtilities.cs: 6254eb1a350eef64e71ef430399d5750 -> 
+  custom:scripting/monoscript/fileName/XrBoxf.cs: 9cdf8996c50dfdfaeb097a07f75fe018 -> 
+  custom:scripting/monoscript/fileName/XrSpatialUpdateSnapshotCreateInfoEXT.cs: 5f861fbe17108f01f080b6ef137d3c2b -> 
+  custom:scripting/monoscript/fileName/BootConfigBuilder.cs: 80cbd1d6b38400b696adb897e5751311 -> a174d8870c7a69fabc7d42a75b0f23aa
+  custom:scripting/precompiled-assembly-types:Microsoft.MixedReality.Toolkit.Tests.Utilities: 6b87f0b023be6c80264a90857f943257 -> 
+  custom:scripting/monoscript/fileName/XrUuid.cs: 357b442998d22a61ee7ea6289d8ef2f2 -> 
+  custom:scripting/monoscript/fileName/OpenXRRenderSettings.cs: 8f6297df34271fdb1ce2d9607ec6261d -> 90647cc400823b41df847a6cbfc29026
+  custom:scripting/monoscript/fileName/EyeGazeInteraction.cs: df93ecad6ff84040ea811a409734aecf -> dc1f12620c8656649cfc16f13969f5fa
+  custom:scripting/monoscript/fileName/OpenXRAnalytics.cs: cd04f750fae989b24a13eb8b7fc568c7 -> 67d5de80ae8e3ee46bb1b4907783d54c
+  custom:scripting/monoscript/fileName/MicrosoftMotionControllerProfile.cs: 047322156082fa203c5ec2a3d6b58d79 -> 6dcaa2067404bed7771687f2f9dfa057
+  custom:scripting/monoscript/fileName/XrSpatialMarkerDataEXT.cs: a6741b6f893827346cfc9a774b7bafd2 -> 
+  custom:scripting/monoscript/fileName/OpenXRRestarter.cs: 42c4a284fa4bc016f7554a7523fe6083 -> c236f3f43c026f409512d203b81e6184
+  custom:scripting/monoscript/fileName/OpenXRFeatureAttribute.cs: 5c95bca3ecb995bf54767d3bdb396139 -> 99305d666df750d87e7264e3c7ae4f2a
+  custom:scripting/monoscript/fileName/AutomaticDynamicResolutionFeature.cs: d1ed7a08e1d1ec27ab122a9729724c3f -> 
+  custom:scripting/monoscript/fileName/TestHand.cs: 30afd99be3bed96016044c3d409e6009 -> 
+  custom:scripting/monoscript/fileName/OpenXRLoaderNoPreInit.cs: 7ea37fe40035155d109f06ed1e31bdc0 -> 8f7a064e1e0bb6e17b9f5d171fe53dfc
+  custom:scripting/monoscript/fileName/XrSpatialComponentAnchorListEXT.cs: 0e0afa3e6d8a71a3af5d9ba1591dcc15 -> 
+  custom:scripting/monoscript/fileName/HandCommonPosesInteraction.cs: a9ba4ac130365bd9a98d3249459ad095 -> c984aa78f460c3bf39ec56bc9a0a414a
+  custom:scripting/monoscript/fileName/OpenXRDiagnosticReport.cs: 81b79e6d53653bad181c2294c861dd29 -> f43e8307d90025ed39c346ed63d1208d
+  custom:scripting/monoscript/fileName/RuntimeDebuggerOpenXRFeatureEditor.cs: 78d558165618d978f07c916ce9e6e2f5 -> 26a9be57964b520d3a47d8c20db877e9
+  custom:scripting/monoscript/fileName/PoseControl.cs: 609dfc7c8c05a1cf200909bbac757fec -> 4ff0d325328ef40fb1693e34ac3358bf
+  custom:scripting/monoscript/fileName/OpenXRFeatureBuildHooks.cs: 1710c5d7a8e48075c9e4aff8b45f1152 -> da31756dd3c74e69bcd7ed1a1983ed53
+  custom:scripting/monoscript/fileName/PlayModeTestUtilities.cs: 79d734fe58994383376769cb577c6a11 -> 
+  custom:scripting/monoscript/fileName/XrSwapchainCreateInfo.cs: b5af2f8b73c40085b4b9c86c7d3bbdf4 -> 
+  custom:scripting/monoscript/fileName/ISpatialCapabilityConfiguration.cs: 0b5a3a1b8063744fdb339978726932e1 -> 
+  custom:scripting/monoscript/fileName/DebugUtilsFeature.cs: 3a7d395b224e1b1de2d336298d29ef3b -> 
+  custom:scripting/monoscript/fileName/XrEventDataSpatialDiscoveryRecommendedEXT.cs: 77c091097cf3fc0bd9f0c1cd23b58d6e -> 
+  custom:scripting/monoscript/fileName/HPReverbG2ControllerProfile.cs: 9d8499f0c7d25c6b81dc777a2c71df61 -> 6aadb5e22feaccfa77ef6db6c4d4541c
+  custom:scripting/monoscript/fileName/XrEventDataBaseHeader.cs: 8900f228b77e5c500217ae92370cf621 -> 
+  custom:scripting/monoscript/fileName/AdditiveActionsAnalytics.cs: 5d28c9b3423349966f48f10bbb00b9dd -> 
+  custom:scripting/monoscript/fileName/XrCreateSpatialContextCompletionEXT.cs: d00741d17d79486eba6755ee110a7032 -> 
+  custom:scripting/monoscript/fileName/XrCreateSpatialPersistenceContextCompletionEXT.cs: 59955994c72bcc38947305aa7419ec24 -> 
+  custom:scripting/monoscript/fileName/XrPosef.cs: a6abfd206bdd5866fa68509755eebc8b -> 
+  custom:scripting/precompiled-assembly-types:Unity.XR.OpenXR.TestTooling: 2b721df6aa39e00e772b0e39f5b1c977 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/BootConfig.cs: 24b01b5e4e987a969a9c22c0ebea884d -> b2c4d54615a39b14509e601dd0f329ff
+  custom:scripting/monoscript/fileName/TestController.cs: 86d5b011ae4f982badd24707bf885638 -> 
+  custom:scripting/monoscript/fileName/XrSpatialMarkerSizeEXT.cs: 802460633f7dd04a4e0e219efe4dc77d -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:Unity.XR.OpenXR.Features.MetaQuestSupport: 4e382c9c34c5d3a8eda448f940ad2cbd -> e11048abc3d8c47937446a8f1fdda267
+  custom:scripting/monoscript/fileName/TestMotionController.cs: d407e1d2c6ac2e68645cfbc1b637f0bf -> 
+  custom:scripting/monoscript/fileName/XrSpatialBounded2DDataEXT.cs: 6c22b3565ace34ff03e4299c916b6585 -> 
+  custom:scripting/monoscript/fileName/XrSpatialPolygon2DDataEXT.cs: 5640bf5f7648631841f5aa152b66134f -> 
+  custom:scripting/monoscript/fileName/OpenXRApiLayerPropertyDrawer.cs: 7c02c5a9dd97e8a8cce07f6447714d4b -> 
+  custom:scripting/monoscript/fileName/XrPerformanceSettingsFeature.cs: 3bba6683d3988347de546d285dd94964 -> d323744d9bc61085862cbc785e1f985c
+  custom:scripting/monoscript/fileName/OpenXRApiLayer.cs: 078ccc025a66cff7c7a6c7e131011456 -> 
+  custom:scripting/monoscript/fileName/OpenXRApiLayersBuildProcessorAndroid.cs: 4e117ec2b1dcbda2e4857b282ad3307d -> 
+  custom:scripting/monoscript/fileName/OpenXRPackageSettings.cs: b11fb0112aeb128e201271bf06e53e96 -> 4f4aaba453bf105fb1c3c3d64247142d
+  custom:scripting/monoscript/fileName/XrSpatialComponentPolygon2DListEXT.cs: 22ec669bead4837730dc1e39362126c6 -> 
+  custom:scripting/monoscript/fileName/ModifyAndroidManifestMeta.cs: 0665e52998c0deb3bd8028395f9cc405 -> 3b920058e4dd8cbdb95cce4af271f981
+  custom:scripting/monoscript/fileName/OpenXRFeatureSetAttribute.cs: 984b4e8e6598cf2b759dd56f021485ae -> 9e20f05fe0a3688af8836175869f0bb7
+  custom:scripting/monoscript/fileName/FoveatedRenderingFeature.cs: daae7f66ce5508c4e7ad8129c0ec3382 -> 3cd591174f2fee5d1b0d6a1875383a9b
+  custom:scripting/monoscript/fileName/HapticControl.cs: 81ffcc968c7774530b274658fb3c363b -> d7a5389cafde2a1337c58e2f0d91a837
+  custom:scripting/monoscript/fileName/MetaQuestFeature.cs: a6b12cd28d1620eaa35548fadb852e2c -> b9c317336250afc5bb5fa2c2df269ea6
+  custom:scripting/monoscript/fileName/OpenXRApiLayers.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/XrSpatialBufferGetInfoEXT.cs: 1bd3a8ea980ce59a24804bc57122758f -> 
+  custom:scripting/monoscript/fileName/WindowsPlatformSupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/XrSpatialContextCreateInfoEXT.cs: 0e0d7dd14674d2b7513e0031148108ef -> 
+  custom:scripting/monoscript/fileName/OpenXRRuntimeSelector.cs: 7e0d7dbc5dab41d73648ca1f9f1a98b5 -> 929d3ce28c815a19c6c335174420bf6b
+  custom:scripting/monoscript/fileName/XrPerformanceSettingsTypes.cs: 48ea32296967fd5d34af1b09b2b71daf -> 5bc9c5b4646eff91646254ce341c6683
+  custom:scripting/monoscript/fileName/XrSpatialBufferEXT.cs: 54c3b37a71e7b8aae9a55cb2df85aa15 -> 
+  custom:scripting/monoscript/fileName/OpenXRFeatureEditor.cs: 80fd68feb25104575fb2fab5d957091c -> 01dd3fecc4e9c7ce9fb6af5d0948ba2a
+  custom:scripting/monoscript/fileName/BuildHelperUtils.cs: 8328d1d9a38e1eb013b8e145e6eaf5e2 -> 619773c3d1b7f3f0ca7461f5c27242a8
+  custom:scripting/monoscript/fileName/ISupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/AndroidPlatformSupport.cs: 2ab8fd8651d357c5173ced515c8ff98b -> 
+  custom:scripting/monoscript/fileName/HandInteractionProfile.cs: 0d2aed2831986eac6f8f9aa17828b9d5 -> 9c7649bd495ee99cc73ddacbe0a8cd95
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityComponentTypesEXT.cs: 0491086d896b652d60857a7111482003 -> 
+  custom:scripting/monoscript/fileName/BuildProfileUtility.cs: 7ab20a134a546ad7dab4dc790fb659df -> 538633e6b1ea93417458d6f4f856fcf6
+  custom:scripting/monoscript/fileName/XrQuaternionf.cs: 633bd6e9696d9e264ffb2afdb5677820 -> 
+  custom:scripting/monoscript/fileName/SpaceWarpFeatureBuildHooks.cs: 90674ce0a0ebfafd380b66f902c3cd0e -> 00c6e26cb9de1634714e54a9166ce550
+  custom:scripting/monoscript/fileName/ModifyAndroidManifestOculus.cs: fb2d868358b34027ef7bebd7c414bb6f -> 1d09740e7edd66fffc5895aae9e385d3
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/XrSpatialPersistenceDataEXT.cs: 86abe762232008a6f5120d935141739d -> 
+  custom:scripting/monoscript/fileName/RuntimeDebuggerOpenXRFeature.cs: ca724df07df4d3ac84a3c339b29d867a -> 8b269b64ad1c99e85d7f28185c15f7bb
+  custom:scripting/monoscript/fileName/Constants.cs: c6482a9c24814a15effbed818adbadf6 -> 8bd15123e37c6712a6736bfa5e547445
+  custom:scripting/monoscript/fileName/MetaQuestFeatureBuildHooks.cs: 9faef18f7993e6e1073d79300a2378de -> 2ac755c66ffd4e4b7c22530386a7ba47
+  custom:scripting/monoscript/fileName/XrSpatialCapabilityConfigurationPlaneTrackingEXT.cs: 7c1927448a4db34810a09e9c0dd9db05 -> 
+  custom:scripting/monoscript/fileName/OpenXRInput.cs: 22c2d7f1ec78d2a3229acc23c316aa56 -> b351db87f98ee399e568b78e0ed353e3
+  custom:scripting/monoscript/fileName/OpenXRInteractionFeature.cs: cdbb80131a5413ae3319d169bec27823 -> a60484418ad6b497996467bb6f98db73
+  custom:scripting/monoscript/fileName/OpenXRSettings.cs: 9418438de5d680b7ea2d93f9b0f92e1f -> f8ff4c7422697fc56884f260233aaf86
+  custom:scripting/monoscript/fileName/OpenXREditorSettings.cs: 2445cd97d9c83a89667b220edba88001 -> 321e3a8126bc4b0248cbcecf63892f31
+  custom:scripting/monoscript/fileName/OpenXRApiLayersBuildProcessor.cs: fbdae14930d4578c586e8a758c7ceade -> 
+  custom:scripting/monoscript/fileName/XrSpatialEntityFromIdCreateInfoEXT.cs: ea5d6569038608018802cc876b67f682 -> 
+  custom:scripting/monoscript/fileName/OpenXRProjectValidation.cs: b212a865ce6bc0eec7aa584eb24e0320 -> 181508e149a91a64c6dfdc447b97c322
+========================================================================
+Received Prepare
+ArgumentException: An item with the same key has already been added. Key: 9de2e6a33a93480478eaf8469cfe8f10
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].TryInsert (TKey key, TValue value, System.Collections.Generic.InsertionBehavior behavior) [0x0015a] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].Add (TKey key, TValue value) [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (TSource[] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector, System.Collections.Generic.IEqualityComparer`1[T] comparer) [0x00029] in <ea489521390f48908a7ce45cb17a6848>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector, System.Collections.Generic.IEqualityComparer`1[T] comparer) [0x00051] in <ea489521390f48908a7ce45cb17a6848>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector) [0x00000] in <ea489521390f48908a7ce45cb17a6848>:0 
+  at UnityEditor.Scripting.ScriptCompilation.AssemblyGraphBuilder.Initialize (System.Collections.Generic.IReadOnlyCollection`1[T] assemblies, System.Collections.Generic.IReadOnlyCollection`1[T] customScriptAssemblyReferences) [0x00046] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.AssemblyGraphBuilderFactory.GetOrCreate (System.String projectPath, System.Collections.Generic.IReadOnlyCollection`1[T] assemblies, System.Collections.Generic.IReadOnlyCollection`1[T] customScriptAssemblyReferences) [0x00038] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.EditorCompilation.GetAssemblyGraphBuilder () [0x00027] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.EditorCompilation.SetAllScripts (System.String[] allScripts) [0x0000d] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.EditorCompilationInterface.SetAllScripts (System.String[] allScripts) [0x00006] in <4b8f645257c94d1296f440a10c6f388e>:0 
+
+Caller must complete domain reload
+ArgumentException: An item with the same key has already been added. Key: 9de2e6a33a93480478eaf8469cfe8f10
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].TryInsert (TKey key, TValue value, System.Collections.Generic.InsertionBehavior behavior) [0x0015a] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at System.Collections.Generic.Dictionary`2[TKey,TValue].Add (TKey key, TValue value) [0x00000] in <1071a2cb0cb3433aae80a793c277a048>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (TSource[] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector, System.Collections.Generic.IEqualityComparer`1[T] comparer) [0x00029] in <ea489521390f48908a7ce45cb17a6848>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector, System.Collections.Generic.IEqualityComparer`1[T] comparer) [0x00051] in <ea489521390f48908a7ce45cb17a6848>:0 
+  at System.Linq.Enumerable.ToDictionary[TSource,TKey,TElement] (System.Collections.Generic.IEnumerable`1[T] source, System.Func`2[T,TResult] keySelector, System.Func`2[T,TResult] elementSelector) [0x00000] in <ea489521390f48908a7ce45cb17a6848>:0 
+  at UnityEditor.Scripting.ScriptCompilation.AssemblyGraphBuilder.Initialize (System.Collections.Generic.IReadOnlyCollection`1[T] assemblies, System.Collections.Generic.IReadOnlyCollection`1[T] customScriptAssemblyReferences) [0x00046] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.AssemblyGraphBuilderFactory.GetOrCreate (System.String projectPath, System.Collections.Generic.IReadOnlyCollection`1[T] assemblies, System.Collections.Generic.IReadOnlyCollection`1[T] customScriptAssemblyReferences) [0x00038] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.EditorCompilation.GetAssemblyGraphBuilder () [0x00027] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.EditorCompilation.SetAllScripts (System.String[] allScripts) [0x0000d] in <4b8f645257c94d1296f440a10c6f388e>:0 
+  at UnityEditor.Scripting.ScriptCompilation.EditorCompilationInterface.SetAllScripts (System.String[] allScripts) [0x00006] in <4b8f645257c94d1296f440a10c6f388e>:0 
+
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.305 seconds
+The file 'MemoryStream' is corrupted! Remove it and launch unity again!
+[Position out of bounds!]
+Fatal Error! The file 'MemoryStream' is corrupted! Remove it and launch unity again!
+[Position out of bounds!]
+Crash!!!
+SymInit: Symbol-SearchPath: 'C:/Program Files/Unity/Hub/Editor/2022.3.62f3/Editor/Data/Mono;.;D:\PROJEK UNITY\BAB 7 (Spatial Sounds);D:\PROJEK UNITY\BAB 7 (Spatial Sounds)\Library\BurstCache\JIT;C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor;C:\WINDOWS;C:\WINDOWS\system32;', symOptions: 534, UserName: 'RINA'
+OS-Version: 10.0.0
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Unity.exe:Unity.exe (00007FF66CDD0000), size: 83107840 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2022.3.62.30479
+C:\WINDOWS\SYSTEM32\ntdll.dll:ntdll.dll (00007FFA392C0000), size: 2514944 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\KERNEL32.DLL:KERNEL32.DLL (00007FFA38440000), size: 823296 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\KERNELBASE.dll:KERNELBASE.dll (00007FFA366C0000), size: 4169728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\CRYPT32.dll:CRYPT32.dll (00007FFA36BA0000), size: 1540096 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\ucrtbase.dll:ucrtbase.dll (00007FFA36DB0000), size: 1359872 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\USER32.dll:USER32.dll (00007FFA38220000), size: 1863680 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\win32u.dll:win32u.dll (00007FFA36B70000), size: 159744 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\s3tcompress.dll:s3tcompress.dll (00007FFA1F820000), size: 180224 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\libfbxsdk.dll:libfbxsdk.dll (00007FF9A1B40000), size: 8019968 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2020.3.7.0
+C:\WINDOWS\System32\GDI32.dll:GDI32.dll (00007FFA38820000), size: 176128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8328
+C:\WINDOWS\System32\ADVAPI32.dll:ADVAPI32.dll (00007FFA391C0000), size: 745472 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\gdi32full.dll:gdi32full.dll (00007FFA36F00000), size: 1224704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\etccompress.dll:etccompress.dll (00007FF9C1C80000), size: 5070848 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\ispc_texcomp.dll:ispc_texcomp.dll (00007FFA1BD00000), size: 1826816 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\msvcrt.dll:msvcrt.dll (00007FFA38C00000), size: 692224 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.26100.8246
+C:\WINDOWS\System32\msvcp_win.dll:msvcp_win.dll (00007FFA36AC0000), size: 667648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\sechost.dll:sechost.dll (00007FFA38750000), size: 696320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\compress_bc7e.dll:compress_bc7e.dll (00007FFA0C920000), size: 1433600 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\SHELL32.dll:SHELL32.dll (00007FFA370D0000), size: 7880704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\FreeImage.dll:FreeImage.dll (0000000180000000), size: 5783552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.18.0.0
+C:\WINDOWS\System32\RPCRT4.dll:RPCRT4.dll (00007FFA378F0000), size: 1146880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\WinPixEventRuntime.dll:WinPixEventRuntime.dll (00007FFA303B0000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.0.1812.6001
+C:\WINDOWS\System32\SHLWAPI.dll:SHLWAPI.dll (00007FFA38CB0000), size: 421888 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\WS2_32.dll:WS2_32.dll (00007FFA38B70000), size: 524288 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\ole32.dll:ole32.dll (00007FFA37A20000), size: 1671168 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\combase.dll:combase.dll (00007FFA37BC0000), size: 3682304 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\umbraoptimizer64.dll:umbraoptimizer64.dll (00007FF9EAE00000), size: 1187840 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\IMM32.dll:IMM32.dll (00007FFA38850000), size: 204800 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\SETUPAPI.dll:SETUPAPI.dll (00007FFA38D20000), size: 4747264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\MSVCP140.dll:MSVCP140.dll (00007FFA23940000), size: 561152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.44.35211.0
+C:\WINDOWS\SYSTEM32\VCRUNTIME140.dll:VCRUNTIME140.dll (00007FFA239D0000), size: 122880 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.44.35211.0
+C:\WINDOWS\SYSTEM32\VCRUNTIME140_1.dll:VCRUNTIME140_1.dll (00007FFA239F0000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 14.44.35211.0
+C:\WINDOWS\System32\OLEAUT32.dll:OLEAUT32.dll (00007FFA38510000), size: 888832 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\WINTRUST.dll:WINTRUST.dll (00007FFA36D20000), size: 536576 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\OPENGL32.dll:OPENGL32.dll (00007FFA1BBF0000), size: 1097728 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\GLU32.dll:GLU32.dll (00007FFA1F7F0000), size: 184320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\IPHLPAPI.DLL:IPHLPAPI.DLL (00007FFA34C90000), size: 208896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\WINHTTP.dll:WINHTTP.dll (00007FFA2FA50000), size: 1216512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\bcrypt.dll:bcrypt.dll (00007FFA36440000), size: 172032 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\WINMM.dll:WINMM.dll (00007FFA2B4E0000), size: 221184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\HID.DLL:HID.DLL (00007FFA34990000), size: 61440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\dwmapi.dll:dwmapi.dll (00007FFA33A50000), size: 192512 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\SketchUpAPI.dll:SketchUpAPI.dll (00007FF9A12A0000), size: 8990720 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 23.0.0.0
+C:\WINDOWS\SYSTEM32\VERSION.dll:VERSION.dll (00007FFA2F3F0000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\NativeProxyHelper.dll:NativeProxyHelper.dll (00007FF9D80A0000), size: 1789952 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\WSOCK32.dll:WSOCK32.dll (00007FFA24730000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\SketchUpCommonPreferences.dll:SketchUpCommonPreferences.dll (00007FFA1F770000), size: 499712 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 23.0.0.0
+C:\WINDOWS\SYSTEM32\Secur32.dll:Secur32.dll (00007FFA335E0000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\SYSTEM32\dxcore.dll:dxcore.dll (00007FFA338A0000), size: 278528 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\SSPICLI.DLL:SSPICLI.DLL (00007FFA35540000), size: 299008 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\OpenRL.dll:OpenRL.dll (00000237E83F0000), size: 12779520 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 1.5.0.2907
+C:\WINDOWS\SYSTEM32\MSVCR100.dll:MSVCR100.dll (0000000067960000), size: 860160 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.40219.325
+C:\WINDOWS\SYSTEM32\MSVCP100.dll:MSVCP100.dll (00000000678C0000), size: 622592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.40219.325
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\embree.dll:embree.dll (00007FF994BC0000), size: 16711680 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2.14.0.0
+C:\WINDOWS\SYSTEM32\cfgmgr32.DLL:cfgmgr32.DLL (00007FFA36130000), size: 331776 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8115
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\tbb.dll:tbb.dll (00007FFA1F670000), size: 413696 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2017.0.2016.1004
+C:\WINDOWS\SYSTEM32\MSWSOCK.DLL:MSWSOCK.DLL (00007FFA357F0000), size: 442368 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\MSVCP120.dll:MSVCP120.dll (00007FFA0F140000), size: 679936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 12.0.21005.1
+C:\WINDOWS\SYSTEM32\MSVCR120.dll:MSVCR120.dll (00007FF9FCF20000), size: 978944 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 12.0.21005.1
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\OpenRL_pthread.dll:OpenRL_pthread.dll (00000237E8200000), size: 61440 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2.9.0.0
+C:\WINDOWS\SYSTEM32\MSASN1.dll:MSASN1.dll (00007FFA35C50000), size: 77824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8246
+C:\WINDOWS\System32\bcryptprimitives.dll:bcryptprimitives.dll (00007FFA36550000), size: 688128 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8328
+C:\WINDOWS\SYSTEM32\kernel.appcore.dll:kernel.appcore.dll (00007FFA352A0000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\system32\uxtheme.dll:uxtheme.dll (00007FFA337A0000), size: 696320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\windows.storage.dll:windows.storage.dll (00007FFA34100000), size: 8912896 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\SHCORE.dll:SHCORE.dll (00007FFA388F0000), size: 1007616 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\profapi.dll:profapi.dll (00007FFA36470000), size: 167936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\system32\IconCodecService.dll:IconCodecService.dll (00007FFA0FA60000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\SYSTEM32\WindowsCodecs.dll:WindowsCodecs.dll (00007FFA31A20000), size: 2277376 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\clbcatq.dll:clbcatq.dll (00007FFA37F50000), size: 712704 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 2001.12.10941.16384
+C:\WINDOWS\System32\netprofm.dll:netprofm.dll (00007FFA30590000), size: 450560 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\NSI.dll:NSI.dll (00007FFA37A10000), size: 40960 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8246
+C:\WINDOWS\SYSTEM32\dhcpcsvc6.DLL:dhcpcsvc6.DLL (00007FFA2FD50000), size: 118784 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\dhcpcsvc.DLL:dhcpcsvc.DLL (00007FFA2FD20000), size: 151552 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\npmproxy.dll:npmproxy.dll (00007FFA2EFC0000), size: 102400 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8328
+C:\WINDOWS\SYSTEM32\DNSAPI.dll:DNSAPI.dll (00007FFA34CD0000), size: 1351680 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\DSPARSE.dll:DSPARSE.dll (00007FFA355C0000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1
+C:\WINDOWS\system32\napinsp.dll:napinsp.dll (00007FFA27EA0000), size: 98304 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\System32\winrnr.dll:winrnr.dll (00007FFA27550000), size: 77824 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\system32\nlansp_c.dll:nlansp_c.dll (00007FFA27520000), size: 139264 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\system32\wshbth.dll:wshbth.dll (00007FFA2FD00000), size: 90112 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.5074
+C:\WINDOWS\System32\fwpuclnt.dll:fwpuclnt.dll (00007FFA2F360000), size: 548864 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Windows\System32\rasadhlp.dll:rasadhlp.dll (00007FFA2D880000), size: 45056 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7920
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\NVUnityPlugin.DLL:NVUnityPlugin.DLL (00007FF9D7E40000), size: 1609728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Data\Tools\astcenc-avx2.dll:astcenc-avx2.dll (00007FF9FE630000), size: 540672 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\MMDevApi.dll:MMDevApi.dll (00007FFA2F9A0000), size: 667648 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\DEVOBJ.dll:DEVOBJ.dll (00007FFA36100000), size: 184320 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\d3d11.dll:d3d11.dll (00007FFA32990000), size: 2494464 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\dxgi.dll:dxgi.dll (00007FFA338F0000), size: 1286144 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\powrprof.dll:powrprof.dll (00007FFA36200000), size: 385024 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.3912
+C:\WINDOWS\SYSTEM32\UMPDC.dll:UMPDC.dll (00007FFA361E0000), size: 81920 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8115
+C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll:directxdatabasehelper.dll (00007FFA1F910000), size: 389120 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_f4c7a2fd13e0f763\nvldumdx.dll:nvldumdx.dll (00007FFA1CC20000), size: 802816 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\SYSTEM32\cryptnet.dll:cryptnet.dll (00007FFA2F1F0000), size: 241664 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\cryptbase.dll:cryptbase.dll (00007FFA35A50000), size: 49152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8246
+C:\WINDOWS\SYSTEM32\wldp.dll:wldp.dll (00007FFA35AF0000), size: 434176 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\drvstore.dll:drvstore.dll (00007FFA2EDD0000), size: 1540096 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\System32\imagehlp.dll:imagehlp.dll (00007FFA381F0000), size: 131072 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.4202
+C:\WINDOWS\SYSTEM32\CRYPTSP.dll:CRYPTSP.dll (00007FFA35BF0000), size: 110592 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\system32\rsaenh.dll:rsaenh.dll (00007FFA35200000), size: 233472 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7705
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_f4c7a2fd13e0f763\nvgpucomp64.dll:nvgpucomp64.dll (00007FFA16300000), size: 80736256 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_f4c7a2fd13e0f763\Display.NvContainer\NvMessageBus.dll:NvMessageBus.dll (00007FFA266F0000), size: 3551232 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.15.3538.9611
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_f4c7a2fd13e0f763\NvMemMapStoragex.dll:NvMemMapStoragex.dll (00007FFA15370000), size: 1245184 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_f4c7a2fd13e0f763\nvwgf2umx.dll:nvwgf2umx.dll (00007FFA101A0000), size: 84860928 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\WINDOWS\system32\nvspcap64.dll:nvspcap64.dll (00007FF9BDE80000), size: 1339392 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 11.0.5.420
+C:\WINDOWS\SYSTEM32\ntmarta.dll:ntmarta.dll (00007FFA353C0000), size: 221184 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.7019
+C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispig.inf_amd64_f4c7a2fd13e0f763\nvppex.dll:nvppex.dll (00007FFA05910000), size: 1798144 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 32.0.15.9186
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\cudart64_90.dll:cudart64_90.dll (00007FFA1F600000), size: 397312 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 6.14.11.9000
+C:\WINDOWS\SYSTEM32\opencl.dll:opencl.dll (00007FFA1D2C0000), size: 483328 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 3.0.6.0
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\radeonrays.dll:radeonrays.dll (00007FF9FCE20000), size: 557056 (result: 0), SymType: '-deferred-', PDB: ''
+C:\Program Files\Unity\Hub\Editor\2022.3.62f3\Editor\Data\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll:mono-2.0-bdwgc.dll (00007FF9A0840000), size: 10825728 (result: 0), SymType: '-deferred-', PDB: ''
+C:\WINDOWS\SYSTEM32\PROPSYS.dll:PROPSYS.dll (00007FFA31340000), size: 1073152 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 7.0.26100.8521
+C:\WINDOWS\SYSTEM32\edputil.dll:edputil.dll (00007FFA0E670000), size: 167936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8115
+C:\Windows\System32\Windows.StateRepositoryPS.dll:Windows.StateRepositoryPS.dll (00007FFA0F4F0000), size: 802816 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8328
+C:\WINDOWS\SYSTEM32\urlmon.dll:urlmon.dll (00007FFA28120000), size: 1953792 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 11.0.26100.8521
+C:\WINDOWS\SYSTEM32\iertutil.dll:iertutil.dll (00007FFA27570000), size: 2904064 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 11.0.26100.8521
+C:\WINDOWS\SYSTEM32\srvcli.dll:srvcli.dll (00007FFA28360000), size: 167936 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1150
+C:\WINDOWS\SYSTEM32\netutils.dll:netutils.dll (00007FFA34C80000), size: 53248 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.1882
+C:\WINDOWS\SYSTEM32\virtdisk.dll:virtdisk.dll (00007FFA088E0000), size: 94208 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\Windows\System32\wintypes.dll:wintypes.dll (00007FFA309A0000), size: 1482752 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8521
+C:\WINDOWS\SYSTEM32\dbghelp.dll:dbghelp.dll (00007FFA2A900000), size: 2367488 (result: 0), SymType: '-deferred-', PDB: '', fileVersion: 10.0.26100.8328
+
+========== OUTPUTTING STACK TRACE ==================
+
+0x00007FFA36781B6A (KERNELBASE) RaiseException
+0x00007FF66EA6D460 (Unity) EditorMonoConsole::LogToConsoleImplementation
+0x00007FF66EA6DE4C (Unity) EditorMonoConsole::LogToConsoleImplementation
+0x00007FF66F700C5F (Unity) DebugStringToFilePostprocessedStacktrace
+0x00007FF66F7003BA (Unity) DebugStringToFile
+0x00007FF66DC917C4 (Unity) CachedReader::OutOfBoundsError
+0x00007FF66DC91E54 (Unity) CachedReader::UpdateReadCache
+0x00007FF66DFF4841 (Unity) Transfer_Blittable_SingleValueField<StreamedBinaryRead,signed char>
+0x00007FF66DF49866 (Unity) ExecuteSerializationCommands<JSONRead>
+0x00007FF66DF63518 (Unity) <lambda_580fa16bd23d18c3e466e7b58feca0a1>::operator()
+0x00007FF66DF5D1A4 (Unity) TransferScriptingObject<StreamedBinaryRead>
+0x00007FF66DF5EA89 (Unity) SerializableManagedRefTransfer::TransferScriptingObjectWithSerializedRefSupport<StreamedBinaryRead>
+0x00007FF66DF76B76 (Unity) SerializableManagedRefTransfer::TransferBinaryInstanceOnly
+0x00007FF66DF4B43F (Unity) SerializableManagedRefTransfer::RestoreBackupImpl<SerializableManagedRefBackupGenerator>
+0x00007FF66DF4B273 (Unity) SerializableManagedRefTransfer::RestoreBackup<SerializableManagedRefBackupGenerator>
+0x00007FF66E0252D5 (Unity) SerializableManagedRefsUtilities::RestoreBackups
+0x00007FF66DF69FCB (Unity) MonoManager::FinalizeReload
+0x00007FF66DF71539 (Unity) MonoManager::ReloadAssembly
+0x00007FF66EEF375B (Unity) LoadDomainAndUserAssemblies
+0x00007FF66F3CBC34 (Unity) WorkerDomainReloadV2
+0x00007FF66F3EBD95 (Unity) <lambda_a753820fe7e089d32000383f09f6e370>::operator()
+0x00007FF66F428812 (Unity) asio::detail::completion_handler<core::mutable_function<void __cdecl(void)>,asio::io_context::basic_executor_type<std::allocator<void>,0> >::do_complete
+0x00007FF66F4147BE (Unity) asio::detail::win_iocp_io_context::do_one
+0x00007FF66F416424 (Unity) asio::detail::win_iocp_io_context::run
+0x00007FF66F426BBC (Unity) IOService::Run
+0x00007FF66F3F9FFF (Unity) AssetImportWorkerClient::Run
+0x00007FF66F3C57E7 (Unity) RunAssetImportWorkerClientV2
+0x00007FF66F3C586B (Unity) RunAssetImporterV2
+0x00007FF66EBDDE2E (Unity) Application::InitializeProject
+0x00007FF66F059015 (Unity) WinMain
+0x00007FF67041B3EE (Unity) __scrt_common_main_seh
+0x00007FFA3846E957 (KERNEL32) BaseThreadInitThunk
+0x00007FFA39347C1C (ntdll) RtlUserThreadStart
+
+========== END OF STACKTRACE ===========
+
+A crash has been intercepted by the crash handler. For call stack and other details, see the latest crash report generated in:
+ * C:/Users/RINA/AppData/Local/Temp/Unity/Editor/Crashes
